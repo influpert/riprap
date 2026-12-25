@@ -443,7 +443,7 @@ The output is similar to the following:
 - OPERATION_ID: the ID of the import operation
 - BUILD_ID: the ID of the build for the import operation
 - IMAGE_NAME: the name of the image to be imported
-- SOURCE_FILE: the URI for the image in Cloud Storage&mdash;for example, gs://my-bucket/my-image.vmdk
+- SOURCE_FILE: the URI for the image in Cloud Storage&mdash;for example, gs://bucket-1/image-1.vmdk
 - PROJECT_NUMBER: the number for the import project
 
 ## filenames

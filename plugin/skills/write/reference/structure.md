@@ -170,7 +170,7 @@ Source: https://developers.google.com/style/lists
 - For sub-steps in procedures and unusual numbering, refer to specific sections within the documentation for guidance.
 #### List or table?
 Tables and lists are both ways to present a set of similarly structured items. Sometimes it's not obvious when to choose one presentation over the other. To decide which presentation to use, see List or table?
-Note: Don't use a list to show only one item; a single item isn't really a list. If you want to set a single item off from surrounding text, then use some other formatting.
+Note: Don't use a list to show only one item. If you want to set a single item off from surrounding text, then use some other formatting. One exception to this guideline is a single-step procedure. For more information, see Single-step procedures.
 #### Types of lists
 Choose one of the following list styles. The following table includes common ways to present lists in our documentation:
 List type | Used for | HTML elements |
@@ -429,13 +429,11 @@ Also recommended: To customize the buttons, do the following:
 Not recommended: To customize the buttons:
 For more information about introducing lists, see Lists.
 #### Single-step procedures
-When a procedure consists of only one step, write the step in one sentence and format it as a bulleted list.
-Recommended:
-- To clear (flush) the entire log, click Clear logcat. Not recommended:
-To clear (flush) the entire log, follow this step:
-- Click Clear logcat. Also not recommended:
-To clear (flush) the entire log, follow this step:
-- Click Clear logcat.
+When a procedure consists of only one step, you can write it as a normal sentence, or you can format it as a single bullet with its own introductory sentence.
+Recommended: To clear (flush) the entire log, click Clear logcat.
+Also recommended:
+To modify a chart, do the following:
+- Click Edit, and then in the Edit visualization pane, edit the chart.
 #### Sub-steps in numbered procedures
 In a numbered procedure, sub-steps are labeled with lowercase letters, and sub-sub-steps get lowercase Roman numerals.
 When a step has sub-steps, treat the step like an introductory sentence: put a colon or a period at the end of the step, as appropriate.
